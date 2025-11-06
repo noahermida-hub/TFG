@@ -84,9 +84,8 @@ ggplot(grid, aes(x = x, y = y, z = z)) +
 
 # Observamos que a estimación neste caso non capta a estrutura dos datos. Esta
 # rixidez nos métodos non paramétricos motiva a busca de métodos máis flexibles,
-# os métodos non paramétricos.
-# Neste traballo ímonos enfocar no estimador de tipo núcleo, aínda que no script
-# "histograma.R" podemos ver as representacións e limitacións do histograma.
+# os métodos non paramétricos.  Aínda que mencionamos o histograma, este método 
+# presenta moitas limitacións, polo que non vai ser de utilidade.
 
 # Imos realizar a estimación de tipo núcleo dos casos e controis de leucemia
 # mediante distintos selectores de ancho de banda: selector normal, validación
@@ -196,6 +195,7 @@ filled.contour(kde_pi2$eval.points[[1]], kde_pi2$eval.points[[2]], kde_pi2$estim
 # Isto suxire a posible presenza de focos de risco nas zonas onde non cabería esperar
 # unha alta concentración de casos, sobre todo na rexión noroeste, que poden estar 
 # asociados a exposicións localizadas como fontes de radiación ou complexos industriais.
+
 
 
 
